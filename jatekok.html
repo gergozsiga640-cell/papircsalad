@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Játékok – Papírcsalád</title>
+<meta name="description" content="Vágj ki egy arcot papírollóval, rakj össze egy papírfigurát, és forgasd meg a tárcsát.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8e1719">
+<link rel="icon" href="kep/ikon.png">
+<link rel="preload" as="image" href="kep/betu_krem.webp">
+<link rel="stylesheet" href="stilus.css">
+<script>document.documentElement.classList.add('js');setTimeout(()=>{if(!window.PC)document.documentElement.classList.remove('js')},9000)</script>
+<script type="module" src="reszek.js"></script>
+<!--megosztas--><meta property="og:title" content="Játékok – Papírcsalád"><meta property="og:description" content="Vágj ki egy arcot papírollóval, rakj össze egy papírfigurát, és forgasd meg a tárcsát."><meta property="og:type" content="website"><meta property="og:locale" content="hu_HU"><meta property="og:image" content="https://gergozsiga640-cell.github.io/papircsalad/kep/megosztas.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><!--/megosztas-->
+</head>
+<body>
+<a class="ugras" href="#tartalom">Ugrás a tartalomhoz</a>
+<header class="fejlec">
+  <a class="nev" href="./" aria-label="Papírcsalád, főoldal"><span class="vago" data-szin="piros">Papírcsalád</span></a>
+  <nav class="menu" id="menu" aria-label="Menü"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html" aria-current="page">Játékok</a><a href="arak.html">Árak és kérdések</a><button class="hangg" type="button" aria-pressed="true"><span>Hang: be</span></button></nav>
+  <a class="fgomb" href="kerem.html">Elkezdem</a>
+  <button class="menug" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+<canvas class="drap" aria-hidden="true"></canvas>
+<main id="tartalom">
+<section class="elso" style="--hatter:#b8512f">
+  <h1 class="vago" data-szin="krem">Játszz a papírral</h1>
+  <p class="bev">Itt 3 játék van. Kipróbálhatod, hogyan lesz egy fotóból papírfigura.</p>
+</section>
+<section class="olloresz" id="ollo">
+  <h2 class="vago" data-szin="piros">Fotóból papírfigura</h2>
+  <p class="bev">Fogd meg az ollót, és vágd körbe a férfi fejét! Papírfigura lesz belőle.</p>
+  <canvas id="ollocv" role="img" aria-label="Egy férfi fényképe. Az olló körbevágja a fejét, és papírfigura lesz belőle."></canvas>
+  <div class="sorban"><button class="gomb" type="button" id="ollogomb">Vágd ki helyettem</button></div>
+  <p class="apro">A fotón egy kitalált férfi van. A képet számítógép készítette.</p>
+</section>
+<section class="epito" id="epito">
+  <h2 class="vago" data-szin="krem">Rakj össze egy figurát</h2>
+  <div class="muhely">
+    <div class="babahaz"><canvas id="babacv" role="img" aria-label="A figura, amit összeraksz"></canvas><blockquote id="mondat" aria-live="polite"></blockquote></div>
+    <div class="fiok">
+      <fieldset><legend>Arc</legend><div class="valaszt" data-mi="arc"></div></fieldset>
+      <fieldset><legend>Ruha</legend><div class="valaszt" data-mi="ruha"></div></fieldset>
+      <fieldset><legend>Kalap</legend><div class="valaszt" data-mi="kalap"></div></fieldset>
+      <label class="mezo"><span>Hogy hívják?</span><input id="bnev" maxlength="24" value="Zoli" autocomplete="off"></label>
+      <label class="mezo"><span>Mi a vicces szokása?</span><select id="bszokas"></select></label>
+      <button class="gomb" type="button" id="bvisz">Ő legyen az első szereplő</button>
+      <p class="apro">Ez csak játék. A te filmedben a figura arca a fotód alapján készül.</p>
+    </div>
+  </div>
+</section>
+<section class="kerek" id="alkalmak">
+  <h2 class="vago" data-szin="krem">Mire kéred?</h2>
+  <p class="bev">Forgasd meg a tárcsát! Minden alkalomhoz mutatunk egy példát. A csillagnál bármit kérhetsz.</p>
+  <div class="ketto">
+    <canvas id="tarcsa" tabindex="0" role="slider" aria-label="Alkalom" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1"></canvas>
+    <div class="pelda" aria-live="polite"><h3></h3><p></p><button class="gomb" type="button" id="alkgomb">Erre az alkalomra kérem</button></div>
+  </div>
+</section><section class="zarokep">
+  <h2 class="vago" data-szin="krem">Jöhet az igazi?</h2>
+  <p class="bev">A filmben a te családod lesz papírból.</p>
+  <div class="sorban"><a class="gomb nagy" href="kerem.html">Elkezdem a filmünket</a></div>
+</section>
+</main>
+<footer class="lab">
+  <canvas id="labcv" role="img" aria-label="Papírkutya a bokrok között. Ha megérinted, ugat."></canvas>
+  <nav aria-label="Lábléc"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><a href="kerem.html">Kérem a filmet</a><a href="kartya.html">Ajándékkártya</a></nav>
+  <nav aria-label="Jogi oldalak"><a href="aszf.html">A próba szabályai</a><a href="adatkezeles.html">Adatkezelés</a><a href="impresszum.html">Impresszum</a></nav>
+</footer>
+<div class="buborek" hidden></div>
+</body>
+</html>

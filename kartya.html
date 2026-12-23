@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajándékkártya – Papírcsalád</title>
+<meta name="description" content="Nyomtass ajándékkártyát a filmhez. A családod beolvassa a QR-kódot, és elindul a film.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8e1719">
+<link rel="icon" href="kep/ikon.png">
+<link rel="preload" as="image" href="kep/betu_krem.webp">
+<link rel="stylesheet" href="stilus.css">
+<script>document.documentElement.classList.add('js');setTimeout(()=>{if(!window.PC)document.documentElement.classList.remove('js')},9000)</script>
+<script type="module" src="reszek.js"></script><script type="module" src="kartya.js"></script>
+<!--megosztas--><meta property="og:title" content="Ajándékkártya – Papírcsalád"><meta property="og:description" content="Nyomtass ajándékkártyát a filmhez. A családod beolvassa a QR-kódot, és elindul a film."><meta property="og:type" content="website"><meta property="og:locale" content="hu_HU"><meta property="og:image" content="https://gergozsiga640-cell.github.io/papircsalad/kep/megosztas.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><!--/megosztas-->
+</head>
+<body>
+<a class="ugras" href="#tartalom">Ugrás a tartalomhoz</a>
+<header class="fejlec">
+  <a class="nev" href="./" aria-label="Papírcsalád, főoldal"><span class="vago" data-szin="piros">Papírcsalád</span></a>
+  <nav class="menu" id="menu" aria-label="Menü"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><button class="hangg" type="button" aria-pressed="true"><span>Hang: be</span></button></nav>
+  <a class="fgomb" href="kerem.html">Elkezdem</a>
+  <button class="menug" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+<canvas class="drap" aria-hidden="true"></canvas>
+<main id="tartalom">
+<section class="elso" style="--hatter:#1b5a60">
+  <h1 class="vago" data-szin="krem">Ajándékkártya</h1>
+  <p class="bev">Írd meg, nyomtasd ki, és add oda! Aki megkapja, beolvassa a QR-kódot a telefonjával, és elindul a film.</p>
+</section>
+<section class="kartyas">
+  <h2 class="olv">A kártya elkészítése</h2>
+  <div class="kartyaasztal">
+    <form id="kartyaurlap" class="papir" novalidate>
+      <label>Kinek adod?<input name="kinek" maxlength="28" autocomplete="off" placeholder="Például: Mari mama"></label>
+      <label>Mit üzensz?<textarea name="uzenet" rows="3" maxlength="120" placeholder="Boldog új évet kívánok! Készült rólatok egy film."></textarea></label>
+      <label>Kitől kapja?<input name="kitol" maxlength="32" autocomplete="off" placeholder="Például: Zoli, Kati és Panni"></label>
+      <label>A film linkje<input name="link" type="url" inputmode="url" autocomplete="off" placeholder="Ezt a kész filmmel küldjük el"></label>
+      <p class="kicsi">Még nincs link? Hagyd üresen. Akkor az kerül a kártyára, hogy a film hamarosan megérkezik.</p>
+      <p class="kartyahiba" role="alert"></p>
+      <button class="gomb nagy" type="submit">Kinyomtatom</button>
+      <p class="kicsi">Amit ide beírsz, az nálad marad. Nem küldjük el sehova.</p>
+    </form>
+    <div class="kartya" aria-live="polite">
+      <canvas class="k-kep" width="900" height="600" role="img" aria-label="Papírfigurák szilveszterkor, tűzijátékkal"></canvas>
+      <div class="k-szoveg"><p class="k-kinek"></p><p class="k-uzenet"></p><p class="k-kitol"></p></div>
+      <div class="k-also"><div class="k-qr"></div><p class="k-mit"></p></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="lab">
+  <canvas id="labcv" role="img" aria-label="Papírkutya a bokrok között. Ha megérinted, ugat."></canvas>
+  <nav aria-label="Lábléc"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><a href="kerem.html">Kérem a filmet</a><a href="kartya.html">Ajándékkártya</a></nav>
+  <nav aria-label="Jogi oldalak"><a href="aszf.html">A próba szabályai</a><a href="adatkezeles.html">Adatkezelés</a><a href="impresszum.html">Impresszum</a></nav>
+</footer>
+<div class="buborek" hidden></div>
+</body>
+</html>

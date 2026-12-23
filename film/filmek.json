@@ -1,0 +1,7 @@
+[
+ {"id": "pisti", "fej": "foto", "cim": "Pisti ágyat szerel", "szoveg": "Pisti összerak egy ágyat. Marad pár csavar. Este az ágy összedől. A család tortával köszönti Pistit.", "csalad": "kitalalt", "mire": "Névnapi köszöntő", "csomag": "koszonto"},
+ {"id": "laci", "fej": "foto", "cim": "Laci éjfélig fent marad", "szoveg": "Laci azt mondja, hogy éjfélig fent lesz. Aztán elalszik. A család sok lufit köt a kanapéjára.", "csalad": "kitalalt", "mire": "Újévi köszöntő", "csomag": "koszonto"},
+ {"id": "kardos_jozsef", "fej": "rajz", "cim": "A Kardos család Zalából", "szoveg": "József őrzi a fűtést. Donát felemeli a kanapét is. Eltűnik az utolsó szelet bejgli. Ki ette meg?", "csalad": "igazi", "mire": "Karácsonyi film", "csomag": "nagyfilm"},
+ {"id": "kardos_csaba", "fej": "rajz", "cim": "Csaba, Klaudia, Léna és Kolos", "szoveg": "Csaba tűzoltó, és mindent elolt. A csillagszórót is. Kolos azt mondja, hogy már fürdött. Tegnapelőtt.", "csalad": "igazi", "mire": "Karácsonyi film", "csomag": "nagyfilm"},
+ {"id": "kovacs", "fotonelkul": true, "fej": "rajz", "cim": "A Kovács család", "szoveg": "Béla papa őrzi a fűtést. Mari mama palacsintát süt. A tortán 70 gyertya ég.", "csalad": "kitalalt", "mire": "Születésnapi film", "csomag": "tortenet"}
+]

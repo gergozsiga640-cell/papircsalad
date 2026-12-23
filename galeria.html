@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galéria – Papírcsalád</title>
+<meta name="description" content="Nézd meg a kész filmeket. Ilyen filmet kapsz te is a saját családodról.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8e1719">
+<link rel="icon" href="kep/ikon.png">
+<link rel="preload" as="image" href="kep/betu_krem.webp">
+<link rel="stylesheet" href="stilus.css">
+<script>document.documentElement.classList.add('js');setTimeout(()=>{if(!window.PC)document.documentElement.classList.remove('js')},9000)</script>
+<script type="module" src="reszek.js"></script>
+<!--megosztas--><meta property="og:title" content="Galéria – Papírcsalád"><meta property="og:description" content="Nézd meg a kész filmeket. Ilyen filmet kapsz te is a saját családodról."><meta property="og:type" content="website"><meta property="og:locale" content="hu_HU"><meta property="og:image" content="https://gergozsiga640-cell.github.io/papircsalad/kep/megosztas.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><!--/megosztas-->
+</head>
+<body>
+<a class="ugras" href="#tartalom">Ugrás a tartalomhoz</a>
+<header class="fejlec">
+  <a class="nev" href="./" aria-label="Papírcsalád, főoldal"><span class="vago" data-szin="piros">Papírcsalád</span></a>
+  <nav class="menu" id="menu" aria-label="Menü"><a href="./">Főoldal</a><a href="galeria.html" aria-current="page">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><button class="hangg" type="button" aria-pressed="true"><span>Hang: be</span></button></nav>
+  <a class="fgomb" href="kerem.html">Elkezdem</a>
+  <button class="menug" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+<canvas class="drap" aria-hidden="true"></canvas>
+<main id="tartalom">
+<section class="elso" style="--hatter:#1c2547">
+  <h1 class="vago" data-szin="krem">Galéria</h1>
+  <p class="bev">Ezeket a filmeket már elkészítettük. A figurák feje kétféle lehet: <a href="#foto">fényképes</a> vagy <a href="#rajz">rajzolt</a>.</p>
+</section>
+<!--filmek-->
+<section class="galeria foto" id="foto">
+  <h2 class="vago" data-szin="arany">Fényképes fej</h2>
+  <p class="bev">A fotódat kivágjuk, és rátesszük a papírfigurára. A fényképed pislog és beszél.</p>
+  <ul>
+    <li>
+    <div class="keret">
+      <video id="film_pisti" preload="none" playsinline poster="film/pisti.jpg" width="720" height="1280" aria-label="Pisti ágyat szerel"><source src="film/pisti.mp4" type="video/mp4"></video>
+      <canvas class="sf" aria-hidden="true"></canvas>
+      <button class="indit" type="button" aria-label="Pisti ágyat szerel: film indítása"><span>Film indítása</span></button>
+    </div>
+      <h3>Pisti ágyat szerel</h3><p>Pisti összerak egy ágyat. Marad pár csavar. Este az ágy összedől. A család tortával köszönti Pistit.</p><p class="adat">Kitalált család. A fotóikat számítógép készítette. Névnapi köszöntő. Hossza: 27 másodperc. Ilyen film a Köszöntő.</p>
+    </li>
+    <li>
+    <div class="keret">
+      <video id="film_laci" preload="none" playsinline poster="film/laci.jpg" width="720" height="1280" aria-label="Laci éjfélig fent marad"><source src="film/laci.mp4" type="video/mp4"></video>
+      <canvas class="sf" aria-hidden="true"></canvas>
+      <button class="indit" type="button" aria-label="Laci éjfélig fent marad: film indítása"><span>Film indítása</span></button>
+    </div>
+      <h3>Laci éjfélig fent marad</h3><p>Laci azt mondja, hogy éjfélig fent lesz. Aztán elalszik. A család sok lufit köt a kanapéjára.</p><p class="adat">Kitalált család. A fotóikat számítógép készítette. Újévi köszöntő. Hossza: 27 másodperc. Ilyen film a Köszöntő.</p>
+    </li>
+  </ul>
+  <div class="sorban"><a class="gomb" href="kerem.html?fej=foto">Fényképes fejjel kérem</a></div>
+</section>
+<section class="galeria rajz" id="rajz">
+  <h2 class="vago" data-szin="krem">Rajzolt fej</h2>
+  <p class="bev">Megrajzoljuk az arcodat a fotód alapján. A rajz pislog, beszél, nevet és mérgelődik.</p>
+  <ul>
+    <li>
+    <div class="keret">
+      <video id="film_kardos_jozsef" preload="none" playsinline poster="film/kardos_jozsef.jpg" width="720" height="1280" aria-label="A Kardos család Zalából"><source src="film/kardos_jozsef.mp4" type="video/mp4"></video>
+      <canvas class="sf" aria-hidden="true"></canvas>
+      <button class="indit" type="button" aria-label="A Kardos család Zalából: film indítása"><span>Film indítása</span></button>
+    </div>
+      <h3>A Kardos család Zalából</h3><p>József őrzi a fűtést. Donát felemeli a kanapét is. Eltűnik az utolsó szelet bejgli. Ki ette meg?</p><p class="adat">Igazi család. Karácsonyi film. Hossza: 1 perc 50 másodperc. Ilyen film a Nagy családi film.</p>
+    </li>
+    <li>
+    <div class="keret">
+      <video id="film_kardos_csaba" preload="none" playsinline poster="film/kardos_csaba.jpg" width="720" height="1280" aria-label="Csaba, Klaudia, Léna és Kolos"><source src="film/kardos_csaba.mp4" type="video/mp4"></video>
+      <canvas class="sf" aria-hidden="true"></canvas>
+      <button class="indit" type="button" aria-label="Csaba, Klaudia, Léna és Kolos: film indítása"><span>Film indítása</span></button>
+    </div>
+      <h3>Csaba, Klaudia, Léna és Kolos</h3><p>Csaba tűzoltó, és mindent elolt. A csillagszórót is. Kolos azt mondja, hogy már fürdött. Tegnapelőtt.</p><p class="adat">Igazi család. Karácsonyi film. Hossza: 2 perc 4 másodperc. Ilyen film a Nagy családi film.</p>
+    </li>
+    <li>
+    <div class="keret">
+      <video id="film_kovacs" preload="none" playsinline poster="film/kovacs.jpg" width="720" height="1280" aria-label="A Kovács család"><source src="film/kovacs.mp4" type="video/mp4"></video>
+      <canvas class="sf" aria-hidden="true"></canvas>
+      <button class="indit" type="button" aria-label="A Kovács család: film indítása"><span>Film indítása</span></button>
+    </div>
+      <h3>A Kovács család</h3><p>Béla papa őrzi a fűtést. Mari mama palacsintát süt. A tortán 70 gyertya ég.</p><p class="adat">Kitalált család. Születésnapi film. Hossza: 45 másodperc. Ilyen film a Családi történet.</p>
+    </li>
+  </ul>
+  <div class="sorban"><a class="gomb" href="kerem.html?fej=rajz">Rajzolt fejjel kérem</a></div>
+</section>
+<!--/filmek-->
+<section class="zarokep">
+  <h2 class="vago" data-szin="krem">Te is kérsz egyet?</h2>
+  <p class="bev">Három film közül választhatsz. Most mindhárom ingyen van.</p>
+  <div class="sorban"><a class="gomb nagy" href="kerem.html">Elkezdem a filmünket</a></div>
+</section>
+</main>
+<footer class="lab">
+  <canvas id="labcv" role="img" aria-label="Papírkutya a bokrok között. Ha megérinted, ugat."></canvas>
+  <nav aria-label="Lábléc"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><a href="kerem.html">Kérem a filmet</a><a href="kartya.html">Ajándékkártya</a></nav>
+  <nav aria-label="Jogi oldalak"><a href="aszf.html">A próba szabályai</a><a href="adatkezeles.html">Adatkezelés</a><a href="impresszum.html">Impresszum</a></nav>
+</footer>
+<div class="buborek" hidden></div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+// Hova mennek a kérések. A kulcs nyilvános: csak beküldeni lehet vele, olvasni nem.
+const HELYI = ['localhost', '127.0.0.1'].includes(location.hostname);
+const ELO_CIM = '', ELO_KULCS = '';
+export const CIM = HELYI ? location.origin : ELO_CIM, KULCS = HELYI ? 'helyi' : ELO_KULCS;
+export const NYILVANOS = 'MIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAtbMlXue2itQIK42yg2a7CwdIQNieGb/HEyIQSOXy/yObiYpIIx/n8cIEvuPHsF+oYmLgHhaPtfXS2c3nizIgwi2tPTh09SyYagLtW9pUa5to0mCUmdAMER4amxVJQ3J9zUzeNbDM2+h6C6xagZFI50Zcvk12gxC9N5BDrG+tT+iIfazA0mq8Uu7DFWyBdF8reWnDIjTVOQt+gq71RR31tXAN583LzwGLkxEQ/JbdBJO4yVely9q/DPxkLHmThRcmm3xwCar4UnAYdif/BwWNSqCB3nee4MTurf/jqGepOglqoNRxJFOy6ANIC1BUzusGtmYQdaNwmRBy7WFv2VmFzTpdi7e7ewFcJuI8v1BGxqsiTDOMUn59JJZXfEqCbiHmpQyc5Z3YWI5dPqEv5LFUJj9aNOc5IOtyanw9KXlZdQLA96ySmTVMgKK2Y+Lo5oReqkoenU0whY+HXAl0wjEqhf3k0extA4TXxORyjMSxDgXGkHc/Stv6ce/Yw8xAeQ5XKOM6n0RN/iaPOz1l13PjzSnia5Fm/0HTWwI3jPP/uKprTDE9FXgqoV8W8cPELfh64YM3gZI1iB5sVg5IwYswf3pX84OT8Qt42SZHK/ycoFMc87jrsPwqN7asinwBqsTWbQcV/wudTcaAukUmif0YT7LvE4d+yxHd8IgYfpark5ECAwEAAQ==';

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papírcsalád – újévi film a családodról, papírfigurákkal</title>
+<meta name="description" content="Küldj pár fotót és pár vicces mondatot. Papírfigurákat készítünk a családodból, és kaptok egy vicces újévi filmet. Most ingyen kipróbálhatod.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8e1719">
+<link rel="icon" href="kep/ikon.png">
+<link rel="preload" as="image" href="kep/betu_piros.webp">
+<link rel="stylesheet" href="stilus.css">
+<link rel="preload" as="image" href="kep/taj.webp"><link rel="preload" as="image" href="kep/dolgok.webp"><link rel="preload" as="image" href="kep/panni.webp"><link rel="preload" as="image" href="kep/zoli.webp"><link rel="preload" as="image" href="kep/kati.webp">
+<script>document.documentElement.classList.add('js');setTimeout(()=>{if(!window.PC)document.documentElement.classList.remove('js')},9000)</script>
+<script type="module" src="kezdo.js"></script><script type="module" src="reszek.js"></script>
+<script type="module" src="csomagok.js"></script>
+<!--megosztas--><meta property="og:title" content="Papírcsalád – újévi film a családodról, papírfigurákkal"><meta property="og:description" content="Küldj pár fotót és pár vicces mondatot. Papírfigurákat készítünk a családodból, és kaptok egy vicces újévi filmet. Most ingyen kipróbálhatod."><meta property="og:type" content="website"><meta property="og:locale" content="hu_HU"><meta property="og:image" content="https://gergozsiga640-cell.github.io/papircsalad/kep/megosztas.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><!--/megosztas-->
+</head>
+<body class="fooldal">
+<a class="ugras" href="#tartalom">Ugrás a tartalomhoz</a>
+<header class="fejlec">
+  <a class="nev" href="./" aria-label="Papírcsalád, főoldal"><span class="vago" data-szin="piros">Papírcsalád</span></a>
+  <nav class="menu" id="menu" aria-label="Menü"><a href="./" aria-current="page">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><button class="hangg" type="button" aria-pressed="true"><span>Hang: be</span></button></nav>
+  <a class="fgomb" href="kerem.html">Elkezdem</a>
+  <button class="menug" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+<canvas class="drap" aria-hidden="true"></canvas>
+<main id="tartalom">
+<section class="hos" aria-label="Kezdő jelenet">
+  <canvas id="szinpad" role="img" aria-label="Papírszínház. A papírfigurák eljátsszák azt a mondatot, ami a táblán áll."></canvas>
+  <canvas class="fuggony" aria-hidden="true"></canvas>
+  <div class="tabla">
+    <h1 class="vago" data-szin="piros">Újévi&nbsp;film a&nbsp;családodról</h1>
+    <label for="mondo">Írj egy mondatot a családodról! A papírfigurák rögtön eljátsszák.</label>
+    <div class="irat"><textarea id="mondo" rows="2" maxlength="160" spellcheck="false"></textarea><button type="button" id="masik">Másik példa</button></div>
+    <div class="tgombok"><a class="gomb nagy" id="kezdd" href="kerem.html">Elkezdem a filmünket</a><a class="gomb vilagos" id="filmgomb" href="galeria.html">Megnézek egy filmet</a></div>
+    <p class="arsor"><b>Most ingyen kipróbálhatod.</b> <span id="hatar">A film 1–2 napon belül kész.</span></p>
+  </div>
+</section>
+<section class="bemutato" id="bemutato">
+  <h2 class="vago" data-szin="krem">Így kéred meg</h2>
+  <p class="bev">A Kovács család megmutatja, hogyan kérték meg a saját filmjüket. Kevesebb mint 1 perc.</p>
+  <div class="bkeret">
+    <canvas id="bemcv" role="img" aria-label="Rajzolt bemutató. A Kovács család négy tagból áll: Zoli, Kati, Panni és Marci. Kiválasztják a Családi történetet és a négyes számot, beírják a neveket, feltöltik a fotókat, vicces dolgokat írnak mindenkiről, és kiválasztják a stílust. A végén megnézik a kész filmet."></canvas>
+    <div class="vege papir"><h3>Most ti jöttök!<br>Hányan lesztek?</h3><p>Koppints egy számra, és kezdjük!</p><ol></ol><p>A következő oldalon kiválasztod, melyik filmet kéred.</p></div>
+  </div>
+  <p class="felirat"></p>
+  <div class="bvez"><button type="button" class="hangg" id="bemallj">Szünet</button><button type="button" class="gomb" id="bemhang">Nézem hanggal</button><ol class="fejezet"></ol></div>
+  <p class="apro">A Kovács család nem igazi család. A fotóikat számítógép készítette.</p>
+</section>
+<section class="ajanlo ujev" id="ujev">
+  <h2 class="vago" data-szin="piros">Újévi filmötletek</h2>
+  <p class="bev">Küldd el a rokonoknak éjfélkor, vagy nézzétek meg együtt szilveszterkor. Válassz egy ötletet, és írd át, ahogy szeretnéd.</p>
+  <ul>
+    <li><canvas data-otlet="Boldog új évet!" width="900" height="600" aria-hidden="true"></canvas><h3>Boldog új évet!</h3><p>Az egész család tűzijátékot néz, és név szerint köszönti a nagyszülőket.</p><button class="gomb" type="button">Ezt kérem</button></li>
+    <li><canvas data-otlet="Ilyen volt az évünk" width="900" height="600" aria-hidden="true"></canvas><h3>Ilyen volt az évünk</h3><p>A film elmeséli, mi történt veletek idén.</p><button class="gomb" type="button">Ezt kérem</button></li>
+    <li><canvas data-otlet="Apa újévi fogadalma" width="900" height="600" aria-hidden="true"></canvas><h3>Apa újévi fogadalma</h3><p>Apa megfogadja, hogy minden nap fut. Január 2-án már csak a hűtőig fut.</p><button class="gomb" type="button">Ezt kérem</button></li>
+  </ul>
+</section>
+<section class="film" id="minta">
+  <h2 class="vago" data-szin="arany">Ilyen filmet kapsz</h2>
+  <div class="szinhaz">
+    <div class="keret">
+      <video id="video" preload="none" playsinline poster="film/kardos_jozsef.jpg" width="720" height="1280" aria-label="A Kardos család karácsonyi filmje"><source src="film/kardos_jozsef.mp4" type="video/mp4"></video>
+      <canvas class="sf" aria-hidden="true"></canvas>
+      <button class="indit" type="button" aria-label="A Kardos család karácsonyi filmje: film indítása"><span>Film indítása</span></button>
+    </div>
+    <div class="mellette">
+      <h3>A Kardos család filmje</h3>
+      <p>József őrzi a fűtést. Donát mindent felemel. Kriszta mindent megtalál. Brúnó azt mondja: „Öt perc!”</p>
+      <p>Ez egy igazi család. Ezt a filmet karácsonyra kapták. Ebben a filmben rajzolt fejük van. Kb. 2 perc hosszú. Ilyen hosszú a Nagy családi film.</p>
+      <a class="gomb" href="galeria.html">Megnézem a többi filmet</a>
+    </div>
+  </div>
+</section>
+<section class="ajanlo fejek" id="fejek">
+  <h2 class="vago" data-szin="piros">Milyen fejet kérsz?</h2>
+  <p class="bev">Amikor megírod a kérésedet, te választasz.</p>
+  <ul>
+    <li><img src="kep/fej_foto.webp" alt="Papírfigura fényképes fejjel" width="640" height="640" loading="lazy"><h3>Fényképes fej</h3><p>A fotódat kivágjuk, és rátesszük a papírfigurára. A fényképed pislog és beszél.</p><p><a href="galeria.html#foto">Megnézek ilyen filmet</a></p><a class="gomb" href="kerem.html?fej=foto">Fényképes fejet kérek</a></li>
+    <li><img src="kep/fej_rajz.webp" alt="Papírfigura rajzolt fejjel" width="640" height="640" loading="lazy"><h3>Rajzolt fej</h3><p>Megrajzoljuk az arcodat a fotód alapján. A rajz pislog, beszél, nevet és mérgelődik.</p><p><a href="galeria.html#rajz">Megnézek ilyen filmet</a></p><a class="gomb" href="kerem.html?fej=rajz">Rajzolt fejet kérek</a></li>
+  </ul>
+  <p class="apro">A két képen ugyanaz az ember van. Ő kitalált ember. A fotóját számítógép készítette.</p>
+</section>
+<section class="csomagsav" id="csomagok" style="--hatter:#1b5a60">
+  <h2 class="vago" data-szin="krem">Melyiket kéred?</h2>
+  <ul class="csomagok" data-csomagok="h3"></ul>
+  <p class="apro"><a href="arak.html#mitortenik">Megnézem, melyik filmben mi történik</a></p>
+</section>
+<section class="pillanat" id="pillanat">
+  <h2 class="vago" data-szin="arany">Képzeld el a szilvesztert</h2>
+  <ol class="sorok">
+    <li>Szilveszter este van. Elindítod a filmet.</li>
+    <li>Béla papa meglátja saját magát papírból.</li>
+    <li>Először egy szót sem szól.</li>
+    <li>Aztán nevetni kezd. És mindenki vele nevet.</li>
+    <li>Mari mama közben megtörli a szemét.</li>
+  </ol>
+  <canvas id="pillcv" role="img" aria-label="Papírból kivágott család ül a kanapén, és egy filmet néz. A nagypapa meglátja magát a filmben, és nevetni kezd. A nagymama szeméből könnycsepp folyik."></canvas>
+  <div class="zaro"><p>Ilyen estékért készítjük ezeket a filmeket.</p><a class="gomb" href="kerem.html">Kinek készüljön a film?</a> <button class="szoveggomb" type="button" id="pillujra">Megnézem még egyszer</button></div>
+</section>
+<section class="mi" id="mi">
+  <h2 class="vago" data-szin="piros">Mi kerül a filmbe?</h2>
+  <ul>
+    <li><canvas data-arc="zoli" aria-hidden="true"></canvas><h3>A mondat, amit mindig mond</h3><p>„Mindjárt kész a hús! Csak még öt perc!”</p></li>
+    <li><canvas data-arc="mari" aria-hidden="true"></canvas><h3>A szokás, amin mindig nevettek</h3><p>Mari mama mindenkinek ad még egy palacsintát. Annak is, aki már tizenkettőt evett.</p></li>
+    <li><canvas data-arc="bela" aria-hidden="true"></canvas><h3>A történet, amit minden szilveszterkor elmeséltek</h3><p>Idén nem csak elmesélitek. Meg is nézitek.</p></li>
+  </ul>
+  <p class="nagymondat">Egy fotón az látszik, milyen volt az arca. A filmben az is benne lesz, mit mondott, és min nevetett.</p>
+</section>
+<section class="ajanlo" id="tovabb">
+  <h2 class="vago" data-szin="piros">Nézz körül</h2>
+  <ul>
+    <li><canvas data-kep="jatek" aria-hidden="true"></canvas><h3>Játékok</h3><p>Vágj ki egy arcot ollóval. Rakj össze egy figurát. Forgasd meg a tárcsát.</p><a class="gomb" href="jatekok.html">Játszom</a></li>
+    <li><canvas data-kep="ar" aria-hidden="true"></canvas><h3>Árak és kérdések</h3><p>Itt látod, melyik filmben mi történik, és hányan lehettek benne.</p><a class="gomb" href="arak.html">Megnézem az árakat</a></li>
+  </ul>
+</section>
+<section class="zarokep">
+  <h2 class="vago" data-szin="krem">Kinek kívánsz boldog új évet?</h2>
+  <p class="bev">Írd meg, hányan lesztek, és mi a vicces bennetek. Kb. 5 perc az egész.</p>
+  <div class="sorban"><a class="gomb nagy" href="kerem.html">Elkezdem a filmünket</a></div>
+</section>
+</main>
+<footer class="lab">
+  <canvas id="labcv" role="img" aria-label="Papírkutya a bokrok között. Ha megérinted, ugat."></canvas>
+  <nav aria-label="Lábléc"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><a href="kerem.html">Kérem a filmet</a><a href="kartya.html">Ajándékkártya</a></nav>
+  <nav aria-label="Jogi oldalak"><a href="aszf.html">A próba szabályai</a><a href="adatkezeles.html">Adatkezelés</a><a href="impresszum.html">Impresszum</a></nav>
+</footer>
+<dialog class="filmablak" aria-label="A Kardos család filmje">
+  <video preload="none" playsinline controls poster="film/kardos_jozsef.jpg" width="720" height="1280"><source src="film/kardos_jozsef.mp4" type="video/mp4"></video>
+  <div class="ablakgombok"><a class="gomb" href="kerem.html">Ilyet kérek rólunk</a><button class="gomb vilagos" type="button">Bezárom</button></div>
+</dialog>
+<div class="buborek" hidden></div>
+</body>
+</html>

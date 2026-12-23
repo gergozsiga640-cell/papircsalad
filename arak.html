@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Árak és kérdések – Papírcsalád</title>
+<meta name="description" content="Három film közül választhatsz. Most mindhárom ingyen van.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8e1719">
+<link rel="icon" href="kep/ikon.png">
+<link rel="preload" as="image" href="kep/betu_krem.webp">
+<link rel="stylesheet" href="stilus.css">
+<script>document.documentElement.classList.add('js');setTimeout(()=>{if(!window.PC)document.documentElement.classList.remove('js')},9000)</script>
+<script type="module" src="reszek.js"></script>
+<script type="module" src="csomagok.js"></script>
+<!--megosztas--><meta property="og:title" content="Árak és kérdések – Papírcsalád"><meta property="og:description" content="Három film közül választhatsz. Most mindhárom ingyen van."><meta property="og:type" content="website"><meta property="og:locale" content="hu_HU"><meta property="og:image" content="https://gergozsiga640-cell.github.io/papircsalad/kep/megosztas.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><!--/megosztas-->
+</head>
+<body>
+<a class="ugras" href="#tartalom">Ugrás a tartalomhoz</a>
+<header class="fejlec">
+  <a class="nev" href="./" aria-label="Papírcsalád, főoldal"><span class="vago" data-szin="piros">Papírcsalád</span></a>
+  <nav class="menu" id="menu" aria-label="Menü"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html" aria-current="page">Árak és kérdések</a><button class="hangg" type="button" aria-pressed="true"><span>Hang: be</span></button></nav>
+  <a class="fgomb" href="kerem.html">Elkezdem</a>
+  <button class="menug" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+<canvas class="drap" aria-hidden="true"></canvas>
+<main id="tartalom">
+<section class="elso" style="--hatter:#1b5a60">
+  <h1 class="vago" data-szin="krem">Árak és kérdések</h1>
+  <p class="bev">Három film közül választhatsz. Most mindhárom ingyen van, mert még próbáljuk az oldalt.</p>
+</section>
+<section class="csomagsav" id="ar">
+  <h2 class="vago" data-szin="arany">Válassz filmet</h2>
+  <ul class="csomagok" data-csomagok="h3"></ul>
+  <noscript><p class="apro">Köszöntő, Családi történet, Nagy családi film. Most mindhárom ingyen van.</p></noscript>
+  <p class="apro">Mindhárom film álló videó, telefonon is jól látszik. 1–2 napon belül kész. <a href="kartya.html">Nyomtatható ajándékkártyát</a> is kapsz hozzá. <a href="galeria.html">Előbb megnézem a kész filmeket</a></p>
+</section>
+<section class="sorrend" id="mitortenik">
+  <h2 class="vago" data-szin="krem">Mi történik a filmben?</h2>
+  <p class="bev">Így osztjuk be az időt.</p>
+  <ul data-jelenetsor></ul>
+</section>
+<section class="lepesek" id="igy">
+  <h2 class="vago" data-szin="piros">Így készül a filmed</h2>
+  <ol class="kotel">
+    <li><h3>Elmeséled</h3><p>Kiválasztod a filmet, és azt, hányan lesztek. Mindenkinek beírod a nevét, és feltöltesz róla egy fotót. Aztán leírsz pár vicces dolgot. Ez kb. 5 perc.</p></li>
+    <li><h3>Elkészítjük</h3><p>Megkapjuk a fotókat és a mondatokat, és elkezdjük a filmedet. Nem kell fizetned.</p></li>
+    <li><h3>Megkapod</h3><p>A film 1–2 napon belül kész. E-mailben küldjük el. Ha valami nem jó benne, szólsz, és kijavítjuk.</p></li>
+  </ol>
+</section>
+<section class="kerdesek" id="kerdesek">
+  <h2 class="vago" data-szin="arany">Kérdések</h2>
+  <div class="valaszok">
+    <details open><summary>Melyik filmet válasszam?</summary><p>Ha csak köszönteni szeretnél valakit, a Köszöntő elég. Ha azt szeretnéd, hogy a film elmesélje, ki milyen a családban, válaszd a Családi történetet. Ha hatan vagytok, vagy hosszabb filmet szeretnél, válaszd a Nagy családi filmet.</p></details>
+    <details><summary>Miért nincs történet a köszöntőben?</summary><p>Fél perc kevés egy egész történethez. Egy vicc és egy köszöntés fér bele jól.</p></details>
+    <details><summary>Ollóval vágjátok ki a figurákat?</summary><p>Nem. A figurák számítógépen készülnek, és mesterséges intelligencia is segít. Úgy néznek ki, mintha papírból lennének.</p></details>
+    <details><summary>Lehet kisállat is a filmben?</summary><p>Igen. Kutya, macska, nyúl, papagáj, hörcsög vagy más állat is lehet benne. Egy kisállat is egy szereplő.</p></details>
+    <details><summary>Mi a különbség a fényképes és a rajzolt fej között?</summary><p>Fényképes fej: a fotódat kivágjuk, és rátesszük a papírfigurára. Rajzolt fej: a fotód alapján megrajzoljuk az arcodat. A rajzolt arc tud nevetni, meglepődni és szomorkodni is. <a href="galeria.html">Itt megnézheted mindkettőt.</a></p></details>
+  <details><summary>Milyen fotó kell?</summary><p>Olyan, amin az arc szemből látszik, és nem sötét. Egy emberről 1 vagy 2 fotó kell.</p></details>
+    <details><summary>Küldhetek fotót gyerekről?</summary><p>Igen, ha te vagy a szülője, vagy ha a szülője megengedte.</p></details>
+    <details><summary>Mi lesz a fotókkal?</summary><p>Csak a filmhez használjuk őket. A film átadása után 30 nappal töröljük a fotókat.</p></details>
+    <details><summary>Mikor lesz kész?</summary><p>1–2 napon belül. Ha későbbre kell, az űrlapon kiválaszthatod a napot.</p></details>
+    <details><summary>Kész lehet még ma?</summary><p>A próba idején nem. Leghamarabb 1–2 nap alatt készül el.</p></details>
+    <details><summary>Mi van, ha nincs kéznél jó fotóm?</summary><p>Minden szereplőről kell egy fotó. Most is csinálhatsz egyet a telefonoddal. Ha később folytatod, az oldal ezen a gépen megjegyzi, amit már beírtál és feltöltöttél.</p></details>
+    <details><summary>Mennyit kell fizetnem?</summary><p>Most semmit. Pár ismerőssel kipróbáljuk, jól működik-e minden. Cserébe azt kérjük: írd meg őszintén, mi tetszett, és mi nem.</p></details>
+    <details><summary>Honnan tudom, milyen filmet kapok?</summary><p>Nézd meg a kész filmeket a <a href="galeria.html">Filmek oldalon</a>. Ott az is ott áll, melyik film melyik csomaghoz hasonlít.</p></details>
+    <details><summary>Mi van, ha nem tetszik?</summary><p>Írd meg, min változtassunk. A Családi történeten 1-szer, a Nagy családi filmen 2-szer változtatunk. A Köszöntőn azt javítjuk ki, amit mi rontottunk el, például egy elírt nevet.</p></details>
+    <details><summary>Mi van, ha négynél többen vagyunk?</summary><p>A Köszöntőben legfeljebb 4 szereplő lehet. A Családi történetben és a Nagy családi filmben legfeljebb 8. Az emberek és a kisállatok együtt számítanak. Ha 8-nál többen vagytok, írd oda a történethez.</p></details>
+    <details><summary>Milyen hosszú lesz a film?</summary><p>A Köszöntő 20–30 másodperc, a Családi történet kb. 1 perc, a Nagy családi film kb. 2 perc.</p></details>
+  </div>
+</section><section class="zarokep">
+  <h2 class="vago" data-szin="krem">Van még kérdésed?</h2>
+  <p class="bev">Írd bele a videókérésbe, vagy kérdezd meg azt, akitől a linket kaptad.</p>
+  <div class="sorban"><a class="gomb nagy" href="kerem.html">Elkezdem a filmünket</a></div>
+</section>
+</main>
+<footer class="lab">
+  <canvas id="labcv" role="img" aria-label="Papírkutya a bokrok között. Ha megérinted, ugat."></canvas>
+  <nav aria-label="Lábléc"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><a href="kerem.html">Kérem a filmet</a><a href="kartya.html">Ajándékkártya</a></nav>
+  <nav aria-label="Jogi oldalak"><a href="aszf.html">A próba szabályai</a><a href="adatkezeles.html">Adatkezelés</a><a href="impresszum.html">Impresszum</a></nav>
+</footer>
+<div class="buborek" hidden></div>
+</body>
+</html>

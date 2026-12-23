@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kérd meg a filmedet – Papírcsalád</title>
+<meta name="description" content="Add meg, hányan lesztek, tölts fel fotókat, és írj pár vicces dolgot. Kb. 5 perc.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#8e1719">
+<link rel="icon" href="kep/ikon.png">
+<link rel="preload" as="image" href="kep/betu_krem.webp">
+<link rel="stylesheet" href="stilus.css">
+<script>document.documentElement.classList.add('js');setTimeout(()=>{if(!window.PC)document.documentElement.classList.remove('js')},9000)</script>
+<script type="module" src="reszek.js"></script>
+<!--megosztas--><meta property="og:title" content="Kérd meg a filmedet – Papírcsalád"><meta property="og:description" content="Add meg, hányan lesztek, tölts fel fotókat, és írj pár vicces dolgot. Kb. 5 perc."><meta property="og:type" content="website"><meta property="og:locale" content="hu_HU"><meta property="og:image" content="https://gergozsiga640-cell.github.io/papircsalad/kep/megosztas.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><!--/megosztas-->
+</head>
+<body class="kerolap">
+<a class="ugras" href="#urlap">Ugrás az űrlaphoz</a>
+<header class="fejlec">
+  <a class="nev" href="./" aria-label="Papírcsalád, főoldal"><span class="vago" data-szin="piros">Papírcsalád</span></a>
+  <nav class="menu" id="menu" aria-label="Menü"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><button class="hangg" type="button" aria-pressed="true"><span>Hang: be</span></button></nav>
+  <button class="menug" type="button" aria-expanded="false" aria-controls="menu">Menü</button>
+</header>
+<canvas class="drap" aria-hidden="true"></canvas>
+<main id="tartalom">
+<section class="rendel elso" id="rendeles">
+  <h1 class="vago" data-szin="krem">Kérd meg a filmedet</h1>
+  <p class="bev">Pár rövid lépés, kb. 5 perc. A film <span style="white-space:nowrap">1–2 napon</span> belül kész.</p>
+  <div class="asztal">
+    <div class="szinter"><div class="szkeret"><canvas id="urlapcv" role="img" aria-label="Papírszínpad. Azt a jelenetet mutatja, amit kérsz."></canvas><p class="vago filmcim" data-szin="krem" aria-hidden="true">Hányan lesztek?</p></div><p class="vazlat">Ez csak gyors vázlat.</p></div>
+    <form id="urlap" novalidate>
+      <div class="halad"><p aria-live="polite"></p><b class="ar" role="status"></b><ol aria-hidden="true"></ol></div>
+      <div class="lapok"></div>
+      <p class="hiba" role="alert"></p>
+      <div class="lepget"><button type="button" class="vissza">Vissza</button><button type="submit" class="gomb tovabb">Tovább</button></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="lab">
+  <canvas id="labcv" role="img" aria-label="Papírkutya a bokrok között. Ha megérinted, ugat."></canvas>
+  <nav aria-label="Lábléc"><a href="./">Főoldal</a><a href="galeria.html">Galéria</a><a href="jatekok.html">Játékok</a><a href="arak.html">Árak és kérdések</a><a href="kerem.html">Kérem a filmet</a><a href="kartya.html">Ajándékkártya</a></nav>
+  <nav aria-label="Jogi oldalak"><a href="aszf.html">A próba szabályai</a><a href="adatkezeles.html">Adatkezelés</a><a href="impresszum.html">Impresszum</a></nav>
+</footer>
+<div class="buborek" hidden></div>
+</body>
+</html>
